@@ -45,3 +45,11 @@
     <img src="assets/activity-light.svg" alt="3D neon commit activity of the last 14 weeks" width="100%">
   </picture>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projlang-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/projlang-light.svg">
+    <img src="assets/projlang-light.svg" alt="Languages used in the free-online-ai-platform project: TypeScript 75.7%, JavaScript 14.4%, PL/pgSQL 8.7%, HTML 1.1%" width="100%">
+  </picture>
+</p>
