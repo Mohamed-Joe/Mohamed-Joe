@@ -3,19 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" alt="Building Free Online AI Platform. One gateway for free and paid AI models. Agents that ask before they act." width="70%">
+  <img src="assets/typing.svg" alt="Rust, Go, TypeScript, Python. PostgreSQL, MySQL, Redis. AI APIs and tooling." width="70%">
 </p>
 
 <p align="center">
-  <img src="assets/skills.svg" alt="TypeScript, Node.js, PostgreSQL, Prisma, Electron, npm" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://github.com/online-life/free-online-ai-platform">
-    <img src="assets/project.svg" alt="Free Online AI Platform: 42 provider presets, 9 roles, 13 skills" width="100%">
-  </a>
-</p>
-
-<p align="center">
-  <img src="assets/ai-stack.svg" alt="AI toolchain: compatible APIs, hosted and self-hosted providers, local runtimes" width="100%">
+  <img src="assets/skills.svg" alt="Languages: TypeScript, JavaScript, Python, Rust, Go, C and C++. Databases: PostgreSQL, MySQL, Redis. Tools: Node.js, Prisma, Electron, npm, AI APIs." width="100%">
 </p>

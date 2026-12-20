@@ -15,5 +15,5 @@
 <rect x="70" y="60" width="560" height="180" rx="22" fill="url(#gl)" stroke="#00e5ff" stroke-opacity=".16"/>
 <text x="104" y="106" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="16" fill="#00e5ff" letter-spacing="3">&gt; ONLINE-LIFE</text>
 <text x="102" y="180" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="-2" fill="#f4f6ff">Mr. Joe</text>
-<text x="104" y="216" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="22" fill="#aab4d4">Building governed, self-hosted AI infrastructure</text><rect class="blink" x="630" y="203" width="0" height="0" fill="none"/>
+<text x="104" y="216" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="22" fill="#aab4d4">Languages, databases and AI APIs</text><rect class="blink" x="630" y="203" width="0" height="0" fill="none"/>
 <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" fill="#7d89b0"><text x="660" y="58" opacity="0">.</text></g></svg>
