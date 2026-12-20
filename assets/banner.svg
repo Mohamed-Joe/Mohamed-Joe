@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-label="Mr. Joe, online-life"><defs><linearGradient id="np" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity=".02"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#00e5ff" stroke-opacity=".05"/></pattern>
+<filter id="blur"><feGaussianBlur stdDeviation="22"/></filter></defs><style>.pulse{animation:p 5s ease-in-out infinite}@keyframes p{50%{opacity:.55}}
+.scan{animation:s 6s linear infinite}@keyframes s{from{transform:translateY(-20px)}to{transform:translateY(320px)}}
+.d1{animation:m1 4s linear infinite}.d2{animation:m2 5s linear infinite}.d3{animation:m3 6s linear infinite}
+@keyframes m1{from{transform:translate(0,0);opacity:0}10%{opacity:1}to{transform:translate(260px,-8px);opacity:0}}
+@keyframes m2{from{transform:translate(0,0);opacity:0}10%{opacity:1}to{transform:translate(300px,-30px);opacity:0}}
+@keyframes m3{from{transform:translate(0,0);opacity:0}10%{opacity:1}to{transform:translate(240px,20px);opacity:0}}
+.blink{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1280" height="300" rx="20" fill="#070912"/><rect width="1280" height="300" rx="20" fill="url(#grid)"/>
+<clipPath id="cl"><rect width="1280" height="300" rx="20"/></clipPath><g clip-path="url(#cl)"><g class="pulse"><circle cx="1080" cy="40" r="170" fill="#a855f7" opacity=".45" filter="url(#blur)"/><circle cx="260" cy="280" r="150" fill="#00e5ff" opacity=".30" filter="url(#blur)"/></g>
+</g><g class="scan"><rect x="0" y="0" width="1280" height="2" fill="#00e5ff" opacity=".18"/></g>
+<g fill="none" stroke="url(#np)" stroke-opacity=".5" stroke-width="1.6"><path d="M820 70C930 70 950 140 1060 130S1180 70 1250 80"/><path d="M820 150C940 150 980 190 1090 190S1190 160 1250 170"/><path d="M820 230C920 230 1000 250 1110 240S1200 235 1250 240"/></g>
+<g fill="#00e5ff"><circle class="d1" cx="840" cy="70" r="4"/></g><g fill="#a855f7"><circle class="d2" cx="840" cy="150" r="4"/></g><g fill="#00e5ff"><circle class="d3" cx="840" cy="230" r="4"/></g>
+<rect x="70" y="60" width="560" height="180" rx="22" fill="url(#gl)" stroke="#00e5ff" stroke-opacity=".16"/>
+<text x="104" y="106" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="16" fill="#00e5ff" letter-spacing="3">&gt; ONLINE-LIFE</text>
+<text x="102" y="180" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="-2" fill="#f4f6ff">Mr. Joe</text>
+<text x="104" y="216" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="22" fill="#aab4d4">Building governed, self-hosted AI infrastructure</text><rect class="blink" x="630" y="203" width="0" height="0" fill="none"/>
+<g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" fill="#7d89b0"><text x="660" y="58" opacity="0">.</text></g></svg>

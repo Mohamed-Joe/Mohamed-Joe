@@ -1,16 +1,21 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Mr. Joe, online-life" width="100%">
+</p>
 
-<!--
-**online-life/online-life** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="assets/typing.svg" alt="Building Free Online AI Platform. One gateway for free and paid AI models. Agents that ask before they act." width="70%">
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/skills.svg" alt="TypeScript, Node.js, PostgreSQL, Prisma, Electron, npm" width="100%">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/online-life/free-online-ai-platform">
+    <img src="assets/project.svg" alt="Free Online AI Platform: 42 provider presets, 9 roles, 13 skills" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <img src="assets/ai-stack.svg" alt="AI toolchain: compatible APIs, hosted and self-hosted providers, local runtimes" width="100%">
+</p>
