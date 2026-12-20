@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="Mr. Joe, online-life" width="100%">
+    <img src="assets/banner-light.svg" alt="Mr. Joe, Mo3amed-Joe" width="100%">
   </picture>
 </p>
 
