@@ -87,5 +87,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mo3amed-Joe">GitHub Profile</a> · Email and LinkedIn URLs can be added when supplied.
+  <a href="https://github.com/Mo3amed-Joe">GitHub Profile</a> · <a href="https://www.linkedin.com/in/account-mohamed-joe/">LinkedIn Profile</a> · Email: add your email URL.
 </p>
