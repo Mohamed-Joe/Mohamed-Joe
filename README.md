@@ -87,5 +87,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mo3amed-Joe">GitHub Profile</a> · <a href="https://www.linkedin.com/in/account-mohamed-joe/">LinkedIn Profile</a> · Email: add your email URL.
+  <a href="https://github.com/Mo3amed-Joe">GitHub Profile</a> · <a href="https://www.linkedin.com/in/account-mohamed-joe/">LinkedIn Profile</a> · <a href="mailto:Mr_Joe_Online@aol.com">Email: Mr_Joe_Online@aol.com</a>
 </p>
