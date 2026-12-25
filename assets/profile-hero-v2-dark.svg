@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Mr. Joe — Software Developer</title><desc id="desc">Backend engineering, AI integration and automation specialist.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#17243A"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".52" stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/></linearGradient><radialGradient id="glow"><stop stop-color="#22D3EE" stop-opacity=".25"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="330" rx="26" fill="url(#bg)"/><circle cx="1040" cy="20" r="300" fill="url(#glow)"/><circle cx="1120" cy="310" r="230" fill="#A78BFA" opacity=".12"/>
+<path d="M0 292 C260 250 400 340 660 282 S1000 245 1200 285" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".8"/>
+<rect x="64" y="64" width="92" height="92" rx="23" fill="#F8FAFC"/><text x="110" y="126" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" fill="#17243A">J.</text>
+<text x="190" y="105" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" fill="#F8FAFC">Mr. Joe</text>
+<text x="192" y="148" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#67E8F9">Software Developer</text>
+<text x="192" y="181" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#CBD5E1">AI &amp; Automation Specialist</text>
+<rect x="192" y="211" width="440" height="4" rx="2" fill="url(#accent)"/>
+<text x="192" y="250" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#E2E8F0">Building intelligent systems. Engineering reliable solutions.</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#CBD5E1"><text x="192" y="286">BACKEND</text><circle cx="276" cy="281" r="3" fill="#22D3EE"/><text x="292" y="286">AI ENGINEERING</text><circle cx="424" cy="281" r="3" fill="#818CF8"/><text x="440" y="286">AUTOMATION</text><circle cx="553" cy="281" r="3" fill="#C084FC"/><text x="569" y="286">SYSTEMS</text></g>
+</svg>

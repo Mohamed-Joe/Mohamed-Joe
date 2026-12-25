@@ -1,91 +1,73 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="Mr. Joe — Software Developer, AI and Automation Specialist" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-v2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-v2-light.svg">
+    <img src="assets/profile-hero-v2-light.svg" alt="Mr. Joe — Software Developer, AI and Automation Specialist" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg">
-    <img src="assets/typing-light.svg" alt="Remote-first software engineering, backend, AI, automation and systems" width="70%">
-  </picture>
+  <a href="https://github.com/Mo3amed-Joe"><img src="https://img.shields.io/badge/GitHub-Mo3amed--Joe-18181B?logo=github&logoColor=white" alt="GitHub profile"></a>
+  <a href="https://www.linkedin.com/in/account-mohamed-joe/"><img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
+  <a href="mailto:Mr_Joe_Online@aol.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0891B2?logo=minutemailer&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-summary-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-summary-light.svg">
-    <img src="assets/profile-summary-light.svg" alt="Professional summary: backend engineering, AI-powered applications, automation, scalability and reliability" width="100%">
-  </picture>
-</p>
+## About
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-skills-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-skills-light.svg">
-    <img src="assets/profile-skills-light.svg" alt="Animated technical skills: backend, systems, frontend, AI, automation, tools and DevOps" width="100%">
-  </picture>
-</p>
+Software Developer focused on backend engineering, AI-powered applications, and automation. I build end-to-end software solutions spanning REST APIs, backend services, external integrations, intelligent workflows, and data-processing systems.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-capabilities-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-capabilities-light.svg">
-    <img src="assets/profile-capabilities-light.svg" alt="Animated core engineering capabilities and delivery" width="100%">
-  </picture>
-</p>
+My engineering priorities are **reliability, maintainability, performance, and practical problem solving**.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-experience-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-experience-light.svg">
-    <img src="assets/profile-experience-light.svg" alt="Professional experience: freelance software developer, project-based and remote" width="100%">
-  </picture>
-</p>
+## Engineering Focus
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-projects-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-projects-light.svg">
-    <img src="assets/profile-projects-light.svg" alt="Selected projects: AI automation, backend API platform, smart productivity engine and performance optimization" width="100%">
-  </picture>
-</p>
+- **Backend engineering:** Node.js, Express, Python, FastAPI, REST API design, service architecture, and integrations.
+- **AI & automation:** AI API integration, intelligent applications, workflow automation, and data-processing pipelines.
+- **Systems & performance:** Rust, Go, C/C++, debugging, refactoring, and performance optimization.
+- **Frontend:** JavaScript, TypeScript, React, Next.js, and frontend/backend integration.
+- **Tools & delivery:** Git, GitHub, Linux, Windows CLI, Docker, Postman, and remote development environments.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-workflow-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-workflow-light.svg">
-    <img src="assets/profile-workflow-light.svg" alt="Animated development workflow and engineering practices" width="100%">
-  </picture>
-</p>
+## Featured Project
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-strengths-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-strengths-light.svg">
-    <img src="assets/profile-strengths-light.svg" alt="Professional strengths and working principles" width="100%">
-  </picture>
-</p>
+### [Free Online AI Platform](https://github.com/Mo3amed-Joe/free-online-ai-platform)
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-presence-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-presence-light.svg">
-    <img src="assets/profile-presence-light.svg" alt="Professional online presence and LinkedIn network of 1,500 plus connections" width="100%">
-  </picture>
-</p>
+A self-hosted AI platform that provides a unified gateway for model providers, policy-aware model routing, governed agents, and isolated project execution.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-focus-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-focus-light.svg">
-    <img src="assets/profile-focus-light.svg" alt="Career focus, remote-first opportunities and professional contact links" width="100%">
-  </picture>
-</p>
+- Unified access to direct providers, hosted gateways, and local runtimes.
+- Free and paid model usage kept separate through explicit policy controls.
+- Agent roles, skills, approval gates, and auditable execution.
+- PostgreSQL-backed tenant and project isolation.
 
-<p align="center">
-  <a href="https://github.com/Mo3amed-Joe">GitHub Profile</a> · <a href="https://www.linkedin.com/in/account-mohamed-joe/">LinkedIn Profile</a> · <a href="mailto:Mr_Joe_Online@aol.com">Email: Mr_Joe_Online@aol.com</a>
-</p>
+[Explore the repository →](https://github.com/Mo3amed-Joe/free-online-ai-platform)
+
+## Professional Experience
+
+**Freelance Software Developer · Project-based / Remote**
+
+- Design and develop backend systems and REST APIs for digital applications.
+- Build backend services and integrate external APIs and AI services.
+- Develop automation tools for repetitive technical and business workflows.
+- Diagnose backend and system-level issues; improve stability and performance through debugging and refactoring.
+- Own delivery across requirements, implementation, testing, and troubleshooting.
+
+## Working Principles
+
+- Structured analysis and root-cause problem solving.
+- Clear technical decisions and maintainable implementation.
+- Independent execution with end-to-end ownership.
+- Continuous learning and adaptation to appropriate technologies.
+- Remote-first collaboration and delivery.
+
+## Professional Network
+
+- LinkedIn network: **1,500+ professional connections**.
+- Areas of interest: software engineering, backend development, AI, automation, system architecture, and technical problem solving.
+
+## Contact
+
+- **GitHub:** [github.com/Mo3amed-Joe](https://github.com/Mo3amed-Joe)
+- **LinkedIn:** [Professional profile](https://www.linkedin.com/in/account-mohamed-joe/)
+- **Email:** [Mr_Joe_Online@aol.com](mailto:Mr_Joe_Online@aol.com)
+
+---
+
+<p align="center"><sub>Building intelligent systems. Engineering reliable solutions.</sub></p>
