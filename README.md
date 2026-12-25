@@ -69,7 +69,6 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 
 ## <img src="assets/icons/section-network.svg" width="25" height="25" align="absmiddle" alt=""> Professional Network
 
-- LinkedIn network: **1,500+ professional connections**.
 - Areas of interest: software engineering, backend development, AI, automation, system architecture, and technical problem solving.
 
 ## <img src="assets/icons/section-connect.svg" width="25" height="25" align="absmiddle" alt=""> Connect
