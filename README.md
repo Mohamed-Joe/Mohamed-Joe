@@ -18,13 +18,13 @@
 
 ---
 
-## About
+## <img src="assets/icons/section-about.svg" width="25" height="25" align="absmiddle" alt=""> About Me
 
 Software Developer focused on backend engineering, AI-powered applications, and automation. I build end-to-end software solutions spanning REST APIs, backend services, external integrations, intelligent workflows, and data-processing systems.
 
 My engineering priorities are **reliability, maintainability, performance, and practical problem solving**.
 
-## Engineering Focus
+## <img src="assets/icons/section-focus.svg" width="25" height="25" align="absmiddle" alt=""> Engineering Focus
 
 | Domain | Technologies & Focus |
 |---|---|
@@ -34,7 +34,7 @@ My engineering priorities are **reliability, maintainability, performance, and p
 | **Frontend Engineering** | JavaScript, TypeScript, React, Next.js, frontend/backend integration |
 | **Tools & Delivery** | Git, GitHub, Linux, Windows CLI, Docker, Postman, remote development environments |
 
-## Featured Project
+## <img src="assets/icons/section-project.svg" width="25" height="25" align="absmiddle" alt=""> Featured Project
 
 ### [Free Online AI Platform](https://github.com/Mo3amed-Joe/free-online-ai-platform)
 
@@ -49,7 +49,7 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
   <a href="https://github.com/Mo3amed-Joe/free-online-ai-platform"><img src="https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"></a>
 </p>
 
-## Professional Experience
+## <img src="assets/icons/section-experience.svg" width="25" height="25" align="absmiddle" alt=""> Professional Experience
 
 **Freelance Software Developer · Project-based / Remote**
 
@@ -59,7 +59,7 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 - Diagnose backend and system-level issues; improve stability and performance through debugging and refactoring.
 - Own delivery across requirements, implementation, testing, and troubleshooting.
 
-## Working Principles
+## <img src="assets/icons/section-principles.svg" width="25" height="25" align="absmiddle" alt=""> Working Principles
 
 - Structured analysis and root-cause problem solving.
 - Clear technical decisions and maintainable implementation.
@@ -67,12 +67,12 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 - Continuous learning and adaptation to appropriate technologies.
 - Remote-first collaboration and delivery.
 
-## Professional Network
+## <img src="assets/icons/section-network.svg" width="25" height="25" align="absmiddle" alt=""> Professional Network
 
 - LinkedIn network: **1,500+ professional connections**.
 - Areas of interest: software engineering, backend development, AI, automation, system architecture, and technical problem solving.
 
-## Connect
+## <img src="assets/icons/section-connect.svg" width="25" height="25" align="absmiddle" alt=""> Connect
 
 <p align="center">
   <a href="https://github.com/Mo3amed-Joe"><img src="assets/icons/github-3d.svg" width="64" alt="GitHub"></a>
