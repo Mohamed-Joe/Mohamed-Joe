@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Mr. Joe — 3D Software Engineering Profile</title>
+<desc id="desc">A premium dimensional glass and polished-metal identity for a software developer focused on backend engineering, AI and automation.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FBFF"/><stop offset=".55" stop-color="#E8F2FF"/><stop offset="1" stop-color="#F3EAFE"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0F172A"/><stop offset=".45" stop-color="#334A70"/><stop offset="1" stop-color="#0E7490"/></linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0891B2"/><stop offset=".5" stop-color="#6366F1"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".96"/><stop offset=".5" stop-color="#DCEBFF" stop-opacity=".72"/><stop offset="1" stop-color="#C4B5FD" stop-opacity=".42"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#67E8F9" stop-opacity=".55"/><stop offset="1" stop-color="#67E8F9" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="drop" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="390" rx="30" fill="url(#bg)"/>
+<circle cx="1000" cy="130" r="310" fill="url(#aura)"/>
+<circle cx="1100" cy="340" r="210" fill="#A78BFA" opacity=".15"/>
+<path d="M0 325 C220 275 390 370 610 315 S990 270 1200 320" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".55"/>
+<g opacity=".25" stroke="#64748B" fill="none"><path d="M730 35h390M770 55h350M850 75h270M900 95h220"/><path d="M820 20v210M870 20v180M920 20v150M970 20v120"/></g>
+<ellipse cx="1020" cy="300" rx="145" ry="27" fill="#64748B" opacity=".25" filter="url(#shadow)"/>
+<g filter="url(#drop)">
+  <path d="M935 108 1015 62 1110 116 1030 163Z" fill="#FFFFFF"/>
+  <path d="M935 108 1030 163 1030 274 935 218Z" fill="#9BB4D7"/>
+  <path d="M1030 163 1110 116 1110 228 1030 274Z" fill="#647DA7"/>
+  <path d="M950 112 1016 76 1093 119 1028 156Z" fill="url(#tile)" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M950 112 1028 156 1028 250 950 205Z" fill="#67E8F9" fill-opacity=".38" stroke="#0891B2" stroke-opacity=".6"/>
+  <path d="M1028 156 1093 119 1093 213 1028 250Z" fill="#A5B4FC" fill-opacity=".5" stroke="#6366F1" stroke-opacity=".6"/>
+  <path d="M976 130 1028 160 1067 138" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+  <circle cx="1028" cy="160" r="7" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"/>
+</g>
+<g filter="url(#drop)">
+  <rect x="64" y="82" width="112" height="112" rx="28" fill="#64748B" opacity=".22" transform="translate(0 10)"/>
+  <rect x="64" y="72" width="112" height="112" rx="28" fill="url(#tile)" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M64 100Q64 72 92 72h56q28 0 28 28" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="120" y="147" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="800" fill="url(#metal)">J.</text>
+</g>
+<text x="212" y="126" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#17243A">Mr. Joe</text>
+<text x="215" y="172" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#0E7490">Software Developer</text>
+<text x="215" y="207" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#475569">AI &amp; Automation Specialist</text>
+<rect x="215" y="232" width="465" height="5" rx="3" fill="url(#neon)" filter="url(#glow)"/>
+<text x="215" y="276" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#334155">Building intelligent systems. Engineering reliable solutions.</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#475569"><text x="215" y="320">BACKEND</text><circle cx="309" cy="315" r="4" fill="#0891B2"/><text x="328" y="320">AI ENGINEERING</text><circle cx="489" cy="315" r="4" fill="#6366F1"/><text x="508" y="320">AUTOMATION</text><circle cx="649" cy="315" r="4" fill="#A855F7"/><text x="668" y="320">SYSTEMS</text></g>
+<path d="M65 350h1070" stroke="#64748B" stroke-opacity=".2"/>
+<text x="65" y="372" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="2" fill="#64748B">ENGINEERED WITH PRECISION</text>
+</svg>

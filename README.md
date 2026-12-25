@@ -1,16 +1,22 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-v2-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-v2-light.svg">
-    <img src="assets/profile-hero-v2-light.svg" alt="Mr. Joe — Software Developer, AI and Automation Specialist" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-3d-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-3d-light.svg">
+    <img src="assets/profile-hero-3d-light.svg" alt="Mr. Joe — Software Developer, AI and Automation Specialist" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mo3amed-Joe"><img src="https://img.shields.io/badge/GitHub-Mo3amed--Joe-18181B?logo=github&logoColor=white" alt="GitHub profile"></a>
-  <a href="https://www.linkedin.com/in/account-mohamed-joe/"><img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
-  <a href="mailto:Mr_Joe_Online@aol.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0891B2?logo=minutemailer&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Mo3amed-Joe"><img src="assets/icons/github-3d.svg" width="76" alt="GitHub"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/account-mohamed-joe/"><img src="assets/icons/linkedin-3d.svg" width="76" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:Mr_Joe_Online@aol.com"><img src="assets/icons/email-3d.svg" width="76" alt="Email"></a>
 </p>
+
+<p align="center"><strong>BACKEND ENGINEERING&nbsp; · &nbsp;AI INTEGRATION&nbsp; · &nbsp;AUTOMATION&nbsp; · &nbsp;SYSTEMS</strong></p>
+
+---
 
 ## About
 
@@ -20,11 +26,13 @@ My engineering priorities are **reliability, maintainability, performance, and p
 
 ## Engineering Focus
 
-- **Backend engineering:** Node.js, Express, Python, FastAPI, REST API design, service architecture, and integrations.
-- **AI & automation:** AI API integration, intelligent applications, workflow automation, and data-processing pipelines.
-- **Systems & performance:** Rust, Go, C/C++, debugging, refactoring, and performance optimization.
-- **Frontend:** JavaScript, TypeScript, React, Next.js, and frontend/backend integration.
-- **Tools & delivery:** Git, GitHub, Linux, Windows CLI, Docker, Postman, and remote development environments.
+| Domain | Technologies & Focus |
+|---|---|
+| **Backend Engineering** | Node.js, Express, Python, FastAPI, REST API design, service architecture, integrations |
+| **AI & Automation** | AI API integration, intelligent applications, workflow automation, data-processing pipelines |
+| **Systems & Performance** | Rust, Go, C/C++, debugging, refactoring, performance optimization |
+| **Frontend Engineering** | JavaScript, TypeScript, React, Next.js, frontend/backend integration |
+| **Tools & Delivery** | Git, GitHub, Linux, Windows CLI, Docker, Postman, remote development environments |
 
 ## Featured Project
 
@@ -37,7 +45,9 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 - Agent roles, skills, approval gates, and auditable execution.
 - PostgreSQL-backed tenant and project isolation.
 
-[Explore the repository →](https://github.com/Mo3amed-Joe/free-online-ai-platform)
+<p>
+  <a href="https://github.com/Mo3amed-Joe/free-online-ai-platform"><img src="https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"></a>
+</p>
 
 ## Professional Experience
 
@@ -62,12 +72,16 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 - LinkedIn network: **1,500+ professional connections**.
 - Areas of interest: software engineering, backend development, AI, automation, system architecture, and technical problem solving.
 
-## Contact
+## Connect
 
-- **GitHub:** [github.com/Mo3amed-Joe](https://github.com/Mo3amed-Joe)
-- **LinkedIn:** [Professional profile](https://www.linkedin.com/in/account-mohamed-joe/)
-- **Email:** [Mr_Joe_Online@aol.com](mailto:Mr_Joe_Online@aol.com)
+<p align="center">
+  <a href="https://github.com/Mo3amed-Joe"><img src="assets/icons/github-3d.svg" width="64" alt="GitHub"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/account-mohamed-joe/"><img src="assets/icons/linkedin-3d.svg" width="64" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:Mr_Joe_Online@aol.com"><img src="assets/icons/email-3d.svg" width="64" alt="Email"></a>
+</p>
 
----
-
-<p align="center"><sub>Building intelligent systems. Engineering reliable solutions.</sub></p>
+<p align="center">
+  <sub>Building intelligent systems. Engineering reliable solutions.</sub>
+</p>
