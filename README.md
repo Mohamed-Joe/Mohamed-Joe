@@ -86,5 +86,8 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 </p>
 
 <p align="center">
-  <picture><img src="assets/signature.svg" alt="Signature of Mr. Joe" width="240"></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+    <img src="assets/signature-light.svg" alt="Signature of Mr. Joe, copyright 2026" width="260">
+  </picture>
 </p>
