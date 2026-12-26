@@ -2,12 +2,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-3d-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-3d-light.svg">
-    <img src="assets/profile-hero-3d-light.svg" alt="Mr. Joe — Software Developer, AI and Automation Specialist" width="100%">
+    <img src="assets/profile-hero-3d-light.svg" alt="Mohamed Joe — Software Developer, AI and Automation Specialist" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mo3amed-Joe"><img src="assets/icons/github-3d.svg" width="76" alt="GitHub"></a>
+  <a href="https://github.com/Mohamed-Joe"><img src="assets/icons/github-3d.svg" width="76" alt="GitHub"></a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/account-mohamed-joe/"><img src="assets/icons/linkedin-3d.svg" width="76" alt="LinkedIn"></a>
   &nbsp;&nbsp;
@@ -36,7 +36,7 @@ My engineering priorities are **reliability, maintainability, performance, and p
 
 ## <img src="assets/icons/section-project.svg" width="25" height="25" align="absmiddle" alt=""> Featured Project
 
-### [Free Online AI Platform](https://github.com/Mo3amed-Joe/free-online-ai-platform)
+### [Free Online AI Platform](https://github.com/Mohamed-Joe/free-online-ai-platform)
 
 A self-hosted AI platform that provides a unified gateway for model providers, policy-aware model routing, governed agents, and isolated project execution.
 
@@ -46,7 +46,7 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 - PostgreSQL-backed tenant and project isolation.
 
 <p>
-  <a href="https://github.com/Mo3amed-Joe/free-online-ai-platform"><img src="https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"></a>
+  <a href="https://github.com/Mohamed-Joe/free-online-ai-platform"><img src="https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"></a>
 </p>
 
 ## <img src="assets/icons/section-experience.svg" width="25" height="25" align="absmiddle" alt=""> Professional Experience
@@ -74,7 +74,7 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 ## <img src="assets/icons/section-connect.svg" width="25" height="25" align="absmiddle" alt=""> Connect
 
 <p align="center">
-  <a href="https://github.com/Mo3amed-Joe"><img src="assets/icons/github-3d.svg" width="64" alt="GitHub"></a>
+  <a href="https://github.com/Mohamed-Joe"><img src="assets/icons/github-3d.svg" width="64" alt="GitHub"></a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/account-mohamed-joe/"><img src="assets/icons/linkedin-3d.svg" width="64" alt="LinkedIn"></a>
   &nbsp;&nbsp;
@@ -83,4 +83,8 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 
 <p align="center">
   <sub>Building intelligent systems. Engineering reliable solutions.</sub>
+</p>
+
+<p align="center">
+  <picture><img src="assets/signature.svg" alt="Signature of Mohamed Joe" width="240"></picture>
 </p>
