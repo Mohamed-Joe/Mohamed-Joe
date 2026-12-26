@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
-<title id="title">Mohamed Joe — 3D Software Engineering Profile</title>
+<title id="title">Mr. Joe — 3D Software Engineering Profile</title>
 <desc id="desc">A premium dimensional glass and polished-metal identity for a software developer focused on backend engineering, AI and automation.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FBFF"/><stop offset=".55" stop-color="#E8F2FF"/><stop offset="1" stop-color="#F3EAFE"/></linearGradient>
@@ -33,7 +33,7 @@
   <path d="M64 100Q64 72 92 72h56q28 0 28 28" fill="none" stroke="#FFFFFF" stroke-width="3"/>
   <text x="120" y="147" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="800" fill="url(#metal)">J.</text>
 </g>
-<text x="212" y="126" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#17243A">Mohamed Joe</text>
+<text x="212" y="126" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#17243A">Mr. Joe</text>
 <text x="215" y="172" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#0E7490">Software Developer</text>
 <text x="215" y="207" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#475569">AI &amp; Automation Specialist</text>
 <rect x="215" y="232" width="465" height="5" rx="3" fill="url(#neon)" filter="url(#glow)"/>

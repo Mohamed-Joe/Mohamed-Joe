@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-3d-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-3d-light.svg">
-    <img src="assets/profile-hero-3d-light.svg" alt="Mohamed Joe — Software Developer, AI and Automation Specialist" width="100%">
+    <img src="assets/profile-hero-3d-light.svg" alt="Mr. Joe — Software Developer, AI and Automation Specialist" width="100%">
   </picture>
 </p>
 
@@ -86,5 +86,5 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 </p>
 
 <p align="center">
-  <picture><img src="assets/signature.svg" alt="Signature of Mohamed Joe" width="240"></picture>
+  <picture><img src="assets/signature.svg" alt="Signature of Mr. Joe" width="240"></picture>
 </p>
