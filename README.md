@@ -20,9 +20,17 @@
 
 ## <picture><img src="assets/icons/section-about.svg" width="25" height="25" align="absmiddle" alt=""></picture> About Me
 
-Software Developer focused on backend engineering, AI-powered applications, and automation. I build end-to-end software solutions spanning REST APIs, backend services, external integrations, intelligent workflows, and data-processing systems.
+I am Mr. Joe, a software developer who builds complete software, from the interface down to the operating system. I work on backend systems and REST APIs, AI agents and automation, and the web front end that sits on top of them.
 
 My engineering priorities are **reliability, maintainability, performance, and practical problem solving**.
+
+## <picture><img src="assets/icons/section-project.svg" width="25" height="25" align="absmiddle" alt=""></picture> Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[DiwanOps](https://github.com/Mohamed-Joe/diwanops)** | An AI operations team for your organization: 11 roles that research, write, design, automate and invoice, and ask for approval before anything goes out. Works with Claude, Codex, Cursor, Gemini and ChatGPT. | Agent skills, Python, Shell |
+| **[Free Online AI Platform](https://github.com/Mohamed-Joe/free-online-ai-platform)** | A self-hosted gateway for AI models that keeps free and paid use apart, with governed agents, user approvals and isolated projects. Pre-release. | TypeScript, Node.js, PostgreSQL, Prisma |
+| **[HookSight](https://github.com/Mohamed-Joe/hooksight)** | Catches, inspects, verifies and replays webhooks on your own machine, and tests how your app handles forged or repeated events. | TypeScript, Node.js |
 
 ## <picture><img src="assets/icons/section-focus.svg" width="25" height="25" align="absmiddle" alt=""></picture> Engineering Focus
 
@@ -33,21 +41,6 @@ My engineering priorities are **reliability, maintainability, performance, and p
 | **Systems & Performance** | Rust, Go, C/C++, debugging, refactoring, performance optimization |
 | **Frontend Engineering** | JavaScript, TypeScript, React, Next.js, frontend/backend integration |
 | **Tools & Delivery** | Git, GitHub, Linux, Windows CLI, Docker, Postman, remote development environments |
-
-## <picture><img src="assets/icons/section-project.svg" width="25" height="25" align="absmiddle" alt=""></picture> Featured Project
-
-### [Free Online AI Platform](https://github.com/Mohamed-Joe/free-online-ai-platform)
-
-A self-hosted AI platform that provides a unified gateway for model providers, policy-aware model routing, governed agents, and isolated project execution.
-
-- Unified access to direct providers, hosted gateways, and local runtimes.
-- Free and paid model usage kept separate through explicit policy controls.
-- Agent roles, skills, approval gates, and auditable execution.
-- PostgreSQL-backed tenant and project isolation.
-
-<p>
-  <a href="https://github.com/Mohamed-Joe/free-online-ai-platform"><img src="https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"></a>
-</p>
 
 ## <picture><img src="assets/icons/section-experience.svg" width="25" height="25" align="absmiddle" alt=""></picture> Professional Experience
 
@@ -66,10 +59,6 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 - Independent execution with end-to-end ownership.
 - Continuous learning and adaptation to appropriate technologies.
 - Remote-first collaboration and delivery.
-
-## <picture><img src="assets/icons/section-network.svg" width="25" height="25" align="absmiddle" alt=""></picture> Professional Network
-
-- Areas of interest: software engineering, backend development, AI, automation, system architecture, and technical problem solving.
 
 ## <picture><img src="assets/icons/section-connect.svg" width="25" height="25" align="absmiddle" alt=""></picture> Connect
 
