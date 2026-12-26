@@ -18,13 +18,13 @@
 
 ---
 
-## <img src="assets/icons/section-about.svg" width="25" height="25" align="absmiddle" alt=""> About Me
+## <picture><img src="assets/icons/section-about.svg" width="25" height="25" align="absmiddle" alt=""></picture> About Me
 
 Software Developer focused on backend engineering, AI-powered applications, and automation. I build end-to-end software solutions spanning REST APIs, backend services, external integrations, intelligent workflows, and data-processing systems.
 
 My engineering priorities are **reliability, maintainability, performance, and practical problem solving**.
 
-## <img src="assets/icons/section-focus.svg" width="25" height="25" align="absmiddle" alt=""> Engineering Focus
+## <picture><img src="assets/icons/section-focus.svg" width="25" height="25" align="absmiddle" alt=""></picture> Engineering Focus
 
 | Domain | Technologies & Focus |
 |---|---|
@@ -34,7 +34,7 @@ My engineering priorities are **reliability, maintainability, performance, and p
 | **Frontend Engineering** | JavaScript, TypeScript, React, Next.js, frontend/backend integration |
 | **Tools & Delivery** | Git, GitHub, Linux, Windows CLI, Docker, Postman, remote development environments |
 
-## <img src="assets/icons/section-project.svg" width="25" height="25" align="absmiddle" alt=""> Featured Project
+## <picture><img src="assets/icons/section-project.svg" width="25" height="25" align="absmiddle" alt=""></picture> Featured Project
 
 ### [Free Online AI Platform](https://github.com/Mohamed-Joe/free-online-ai-platform)
 
@@ -49,7 +49,7 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
   <a href="https://github.com/Mohamed-Joe/free-online-ai-platform"><img src="https://img.shields.io/badge/Explore_Project-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"></a>
 </p>
 
-## <img src="assets/icons/section-experience.svg" width="25" height="25" align="absmiddle" alt=""> Professional Experience
+## <picture><img src="assets/icons/section-experience.svg" width="25" height="25" align="absmiddle" alt=""></picture> Professional Experience
 
 **Freelance Software Developer · Project-based / Remote**
 
@@ -59,7 +59,7 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 - Diagnose backend and system-level issues; improve stability and performance through debugging and refactoring.
 - Own delivery across requirements, implementation, testing, and troubleshooting.
 
-## <img src="assets/icons/section-principles.svg" width="25" height="25" align="absmiddle" alt=""> Working Principles
+## <picture><img src="assets/icons/section-principles.svg" width="25" height="25" align="absmiddle" alt=""></picture> Working Principles
 
 - Structured analysis and root-cause problem solving.
 - Clear technical decisions and maintainable implementation.
@@ -67,11 +67,11 @@ A self-hosted AI platform that provides a unified gateway for model providers, p
 - Continuous learning and adaptation to appropriate technologies.
 - Remote-first collaboration and delivery.
 
-## <img src="assets/icons/section-network.svg" width="25" height="25" align="absmiddle" alt=""> Professional Network
+## <picture><img src="assets/icons/section-network.svg" width="25" height="25" align="absmiddle" alt=""></picture> Professional Network
 
 - Areas of interest: software engineering, backend development, AI, automation, system architecture, and technical problem solving.
 
-## <img src="assets/icons/section-connect.svg" width="25" height="25" align="absmiddle" alt=""> Connect
+## <picture><img src="assets/icons/section-connect.svg" width="25" height="25" align="absmiddle" alt=""></picture> Connect
 
 <p align="center">
   <a href="https://github.com/Mohamed-Joe"><img src="assets/icons/github-3d.svg" width="64" alt="GitHub"></a>
