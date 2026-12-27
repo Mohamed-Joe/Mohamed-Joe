@@ -77,6 +77,6 @@ My engineering priorities are **reliability, maintainability, performance, and p
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-    <img src="assets/signature-light.svg" alt="Signature of Mr. Joe, copyright 2026" width="260">
+    <img src="assets/signature-light.svg" alt="Signature of Mr. Joe, copyright 2027" width="260">
   </picture>
 </p>
