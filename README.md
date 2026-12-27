@@ -29,7 +29,7 @@ My engineering priorities are **reliability, maintainability, performance, and p
 | Project | What it does | Built with |
 |---|---|---|
 | **[DiwanOps](https://github.com/Mohamed-Joe/diwanops)** | An AI operations team for your organization: 11 roles that research, write, design, automate and invoice, and ask for approval before anything goes out. Works with Claude, Codex, Cursor, Gemini and ChatGPT. | Agent skills, Python, Shell |
-| **[Free Online AI Platform](https://github.com/Mohamed-Joe/free-online-ai-platform)** | A self-hosted gateway for AI models that keeps free and paid use apart, with governed agents, user approvals and isolated projects. Pre-release. | TypeScript, Node.js, PostgreSQL, Prisma |
+| **[RawaQ AI Platform](https://github.com/Mohamed-Joe/RawaQ-AI-Platform)** | A self-hosted gateway for free AI models, with governed agents, user approvals and isolated projects. Pre-release. | TypeScript, Node.js, PostgreSQL, Prisma |
 | **[HookSight](https://github.com/Mohamed-Joe/hooksight)** | Catches, inspects, verifies and replays webhooks on your own machine, and tests how your app handles forged or repeated events. | TypeScript, Node.js |
 
 ## <picture><img src="assets/icons/section-focus.svg" width="25" height="25" align="absmiddle" alt=""></picture> Engineering Focus
