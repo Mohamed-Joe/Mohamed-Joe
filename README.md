@@ -26,11 +26,12 @@ My engineering priorities are **reliability, maintainability, performance, and p
 
 ## <picture><img src="assets/icons/section-project.svg" width="25" height="25" align="absmiddle" alt=""></picture> Projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[DiwanOps](https://github.com/Mohamed-Joe/diwanops)** | An AI operations team for your organization: 11 roles that research, write, design, automate and invoice, and ask for approval before anything goes out. Works with Claude, Codex, Cursor, Gemini and ChatGPT. | Agent skills, Python, Shell |
-| **[RawaQ AI Platform](https://github.com/Mohamed-Joe/RawaQ-AI-Platform)** | A self-hosted gateway for free AI models, with governed agents, user approvals and isolated projects. Pre-release. | TypeScript, Node.js, PostgreSQL, Prisma |
-| **[HookSight](https://github.com/Mohamed-Joe/hooksight)** | Catches, inspects, verifies and replays webhooks on your own machine, and tests how your app handles forged or repeated events. | TypeScript, Node.js |
+| Project | What it does |
+|:---:|---|
+| <img src="assets/icons/project-diwanops.svg" width="32" height="32" alt=""><br>**[DiwanOps](https://github.com/Mohamed-Joe/DiwanOps)** | An AI operations team for your organization: 11 roles that research, write, design, automate and invoice, and ask for approval before anything goes out. Works with Claude, Codex, Cursor, Gemini and ChatGPT.<br><sub>Agent skills · Python · Shell</sub> |
+| <img src="assets/icons/project-slotwise.svg" width="32" height="32" alt=""><br>**[SlotWise](https://github.com/Mohamed-Joe/SlotWise)** | AI skills that design and review booking systems: availability, double-booking, time zones and cancellation rules.<br><sub>Agent skills · Shell · PowerShell</sub> |
+| <img src="assets/icons/project-rawaq.svg" width="32" height="32" alt=""><br>**[RawaQ AI](https://github.com/Mohamed-Joe/RawaQ-AI-Platform)** | A self-hosted gateway for free AI models, with governed agents, user approvals and isolated projects. Pre-release.<br><sub>TypeScript · Node.js · PostgreSQL · Prisma</sub> |
+| <img src="assets/icons/project-hooksight.svg" width="32" height="32" alt=""><br>**[HookSight](https://github.com/Mohamed-Joe/HookSight)** | Catches, inspects, verifies and replays webhooks on your own machine, and tests how your app handles forged or repeated events.<br><sub>TypeScript · Node.js</sub> |
 
 ## <picture><img src="assets/icons/section-focus.svg" width="25" height="25" align="absmiddle" alt=""></picture> Engineering Focus
 
